@@ -1,0 +1,1845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Fit Mart – Elite Home Fitness | 100% FREE Cash On Delivery</title>
+<meta name="description" content="Fit Mart offers elite home fitness equipment with FREE Cash on Delivery. Shop premium tummy trimmers, grip strengtheners & more. Trusted by thousands of fitness enthusiasts across India."/>
+<meta name="keywords" content="home fitness equipment, tummy trimmer, grip strengthener, free cod, cash on delivery fitness"/>
+<meta property="og:title" content="Fit Mart – Elite Home Fitness"/>
+<meta property="og:description" content="Elite Home Fitness Equipment | 100% FREE Cash On Delivery"/>
+<meta property="og:type" content="website"/>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💪</text></svg>"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+/* ============================================================
+   CSS CUSTOM PROPERTIES – LUXURY DARK FITNESS SYSTEM
+   ============================================================ */
+:root{
+  --black:#0A0A0A;
+  --dark-blue:#0F172A;
+  --mid-dark:#111827;
+  --card-bg:rgba(255,255,255,0.04);
+  --card-border:rgba(255,255,255,0.08);
+  --orange:#F97316;
+  --orange-light:#FB923C;
+  --green:#22C55E;
+  --silver:#CBD5E1;
+  --white:#FFFFFF;
+  --gradient-accent:linear-gradient(135deg,#F97316,#FB923C);
+  --gradient-bg:linear-gradient(180deg,#0A0A0A,#111827);
+  --gradient-hero:linear-gradient(180deg,rgba(10,10,10,0.3) 0%,rgba(10,10,10,0.7) 60%,rgba(10,10,10,0.97) 100%);
+  --font-head:'Playfair Display',Georgia,serif;
+  --font-body:'Inter',system-ui,sans-serif;
+  --ease-luxury:cubic-bezier(0.23,1,0.32,1);
+  --ease-spring:cubic-bezier(0.34,1.56,0.64,1);
+  --radius-card:18px;
+  --shadow-glow:0 0 30px rgba(249,115,22,0.25);
+  --shadow-green:0 0 24px rgba(34,197,94,0.35);
+  --transition:0.4s var(--ease-luxury);
+}
+
+/* ============================================================
+   RESET & BASE
+   ============================================================ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  background:var(--black);
+  color:var(--silver);
+  font-family:var(--font-body);
+  line-height:1.6;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%;height:auto}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;border:none;outline:none;font-family:var(--font-body)}
+ul{list-style:none}
+
+/* ============================================================
+   SCROLLBAR
+   ============================================================ */
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-track{background:var(--black)}
+::-webkit-scrollbar-thumb{background:var(--orange);border-radius:2px}
+
+/* ============================================================
+   ANNOUNCEMENT BAR
+   ============================================================ */
+#announcement-bar{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  background:linear-gradient(90deg,rgba(34,197,94,0.12),rgba(34,197,94,0.06),rgba(34,197,94,0.12));
+  border-bottom:1px solid rgba(34,197,94,0.2);
+  padding:9px 16px;
+  text-align:center;
+  font-size:.72rem;
+  font-weight:600;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--green);
+  overflow:hidden;
+}
+#announcement-bar::before{
+  content:'';
+  position:absolute;inset:0;
+  background:linear-gradient(90deg,transparent 0%,rgba(34,197,94,0.15) 50%,transparent 100%);
+  animation:shimmer 3s infinite;
+  pointer-events:none;
+}
+@keyframes shimmer{
+  0%{transform:translateX(-100%)}
+  100%{transform:translateX(100%)}
+}
+.ann-inner{
+  display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;
+  position:relative;
+}
+.ann-dot{
+  width:6px;height:6px;border-radius:50%;background:var(--green);
+  box-shadow:0 0 8px var(--green);
+  animation:pulse-dot 1.8s ease-in-out infinite;
+  flex-shrink:0;
+}
+@keyframes pulse-dot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(0.7)}}
+
+/* ============================================================
+   NAVIGATION
+   ============================================================ */
+#navbar{
+  position:fixed;top:37px;left:0;right:0;z-index:999;
+  padding:14px 24px;
+  display:flex;align-items:center;justify-content:space-between;
+  transition:background var(--transition),backdrop-filter var(--transition),padding var(--transition);
+}
+#navbar.scrolled{
+  background:rgba(10,10,10,0.92);
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+  border-bottom:1px solid rgba(255,255,255,0.06);
+  padding:10px 24px;
+}
+.nav-logo{
+  font-family:var(--font-head);
+  font-size:1.45rem;
+  font-weight:900;
+  color:var(--white);
+  letter-spacing:-.02em;
+  display:flex;align-items:center;gap:8px;
+}
+.nav-logo span{
+  background:var(--gradient-accent);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  background-clip:text;
+}
+.nav-actions{display:flex;align-items:center;gap:12px}
+.nav-cart-btn{
+  position:relative;
+  background:rgba(255,255,255,0.06);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:50px;
+  padding:9px 20px;
+  color:var(--white);
+  font-size:.8rem;
+  font-weight:600;
+  letter-spacing:.04em;
+  display:flex;align-items:center;gap:8px;
+  transition:all var(--transition);
+}
+.nav-cart-btn:hover{
+  background:rgba(249,115,22,0.12);
+  border-color:var(--orange);
+  box-shadow:var(--shadow-glow);
+}
+.cart-badge{
+  position:absolute;top:-6px;right:-6px;
+  background:var(--gradient-accent);
+  color:var(--white);
+  font-size:.62rem;
+  font-weight:700;
+  width:18px;height:18px;
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  opacity:0;transform:scale(0);
+  transition:all var(--ease-spring) 0.15s;
+}
+.cart-badge.visible{opacity:1;transform:scale(1)}
+
+/* ============================================================
+   HERO SECTION
+   ============================================================ */
+#hero{
+  position:relative;
+  width:100%;height:100svh;min-height:600px;
+  display:flex;align-items:flex-end;justify-content:center;
+  overflow:hidden;
+  margin-top:37px;
+}
+.hero-video-wrap{
+  position:absolute;inset:0;z-index:0;
+  background:#0A0A0A;
+}
+.hero-video-wrap iframe{
+  width:100%;height:100%;
+  border:none;
+  pointer-events:none;
+  /* Vimeo embed fills container */
+}
+.hero-overlay{
+  position:absolute;inset:0;z-index:1;
+  background:var(--gradient-hero);
+}
+.hero-content{
+  position:relative;z-index:2;
+  text-align:center;
+  padding:0 20px 72px;
+  max-width:780px;
+  width:100%;
+  animation:hero-fade-in 1.2s var(--ease-luxury) both;
+}
+@keyframes hero-fade-in{
+  from{opacity:0;transform:translateY(32px)}
+  to{opacity:1;transform:translateY(0)}
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(34,197,94,0.12);
+  border:1px solid rgba(34,197,94,0.3);
+  border-radius:50px;
+  padding:6px 16px;
+  font-size:.72rem;
+  font-weight:700;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--green);
+  margin-bottom:22px;
+  box-shadow:var(--shadow-green);
+  animation:hero-fade-in 1.2s var(--ease-luxury) 0.15s both;
+}
+.hero-badge-dot{
+  width:7px;height:7px;border-radius:50%;
+  background:var(--green);
+  box-shadow:0 0 10px var(--green);
+  animation:pulse-dot 1.8s infinite;
+}
+.hero-h1{
+  font-family:var(--font-head);
+  font-size:clamp(2.8rem,8vw,6rem);
+  font-weight:900;
+  color:var(--white);
+  line-height:1.06;
+  letter-spacing:-.025em;
+  margin-bottom:18px;
+  animation:hero-fade-in 1.2s var(--ease-luxury) 0.3s both;
+}
+.hero-h1 .accent{
+  background:var(--gradient-accent);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  background-clip:text;
+}
+.hero-sub{
+  font-size:clamp(.95rem,2.4vw,1.15rem);
+  color:rgba(203,213,225,0.8);
+  font-weight:400;
+  margin-bottom:32px;
+  animation:hero-fade-in 1.2s var(--ease-luxury) 0.45s both;
+}
+.hero-cta-row{
+  display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;
+  animation:hero-fade-in 1.2s var(--ease-luxury) 0.6s both;
+}
+.btn-primary{
+  position:relative;overflow:hidden;
+  background:var(--gradient-accent);
+  border:none;
+  color:var(--white);
+  font-weight:700;
+  font-size:.9rem;
+  letter-spacing:.04em;
+  padding:16px 34px;
+  border-radius:50px;
+  box-shadow:0 8px 32px rgba(249,115,22,0.4);
+  transition:all var(--transition);
+  display:inline-flex;align-items:center;gap:8px;
+}
+.btn-primary:hover{
+  transform:translateY(-2px) scale(1.02);
+  box-shadow:0 14px 40px rgba(249,115,22,0.55);
+}
+.btn-primary .ripple{
+  position:absolute;border-radius:50%;
+  background:rgba(255,255,255,0.3);
+  transform:scale(0);
+  animation:ripple-anim 0.55s linear;
+  pointer-events:none;
+}
+@keyframes ripple-anim{to{transform:scale(4);opacity:0}}
+
+.btn-ghost{
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.15);
+  color:var(--white);
+  font-weight:600;
+  font-size:.9rem;
+  padding:15px 30px;
+  border-radius:50px;
+  transition:all var(--transition);
+  display:inline-flex;align-items:center;gap:8px;
+}
+.btn-ghost:hover{
+  background:rgba(255,255,255,0.1);
+  border-color:rgba(255,255,255,0.3);
+  transform:translateY(-2px);
+}
+
+/* COUNTDOWN */
+.hero-timer{
+  margin-top:28px;
+  display:flex;align-items:center;justify-content:center;gap:6px;
+  animation:hero-fade-in 1.2s var(--ease-luxury) 0.75s both;
+}
+.timer-label{
+  font-size:.68rem;
+  font-weight:600;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:rgba(203,213,225,0.5);
+  margin-right:6px;
+}
+.timer-block{
+  display:flex;flex-direction:column;align-items:center;
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(255,255,255,0.08);
+  border-radius:8px;
+  padding:6px 10px;
+  min-width:42px;
+  backdrop-filter:blur(8px);
+}
+.timer-num{
+  font-family:var(--font-head);
+  font-size:1.1rem;
+  font-weight:700;
+  color:var(--white);
+  line-height:1;
+  font-variant-numeric:tabular-nums;
+}
+.timer-unit{
+  font-size:.55rem;
+  text-transform:uppercase;
+  letter-spacing:.08em;
+  color:rgba(203,213,225,0.5);
+  margin-top:2px;
+}
+.timer-sep{color:rgba(203,213,225,0.3);font-size:1rem;font-weight:300;padding-bottom:6px}
+
+/* SCROLL INDICATOR */
+.scroll-indicator{
+  position:absolute;bottom:22px;left:50%;transform:translateX(-50%);
+  z-index:3;display:flex;flex-direction:column;align-items:center;gap:6px;
+  animation:hero-fade-in 1.2s var(--ease-luxury) 1.1s both;
+}
+.scroll-indicator span{
+  font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;
+  color:rgba(203,213,225,0.4);
+}
+.scroll-mouse{
+  width:20px;height:30px;border:1.5px solid rgba(255,255,255,0.2);
+  border-radius:12px;position:relative;display:flex;justify-content:center;
+}
+.scroll-dot{
+  width:3px;height:6px;background:var(--orange);border-radius:2px;
+  margin-top:5px;animation:scroll-dot 1.8s ease-in-out infinite;
+}
+@keyframes scroll-dot{0%{transform:translateY(0);opacity:1}100%{transform:translateY(10px);opacity:0}}
+
+/* ============================================================
+   SECTION COMMONS
+   ============================================================ */
+.section{padding:80px 20px;position:relative}
+.section-inner{max-width:1200px;margin:0 auto}
+.section-label{
+  display:inline-block;
+  font-size:.68rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;
+  color:var(--orange);
+  margin-bottom:12px;
+}
+.section-title{
+  font-family:var(--font-head);
+  font-size:clamp(2rem,5vw,3rem);
+  font-weight:800;
+  color:var(--white);
+  letter-spacing:-.025em;
+  line-height:1.1;
+  margin-bottom:16px;
+}
+.section-sub{
+  font-size:.95rem;
+  color:rgba(203,213,225,0.65);
+  max-width:520px;
+}
+.section-head{margin-bottom:52px}
+
+/* FADE-IN OBSERVER */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 0.7s var(--ease-luxury),transform 0.7s var(--ease-luxury)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-delay-1{transition-delay:.1s}
+.reveal-delay-2{transition-delay:.2s}
+.reveal-delay-3{transition-delay:.3s}
+.reveal-delay-4{transition-delay:.4s}
+
+/* ============================================================
+   TRUST STRIP
+   ============================================================ */
+#trust-strip{
+  padding:22px 20px;
+  background:linear-gradient(90deg,rgba(249,115,22,0.04),rgba(249,115,22,0.08),rgba(249,115,22,0.04));
+  border-top:1px solid rgba(249,115,22,0.12);
+  border-bottom:1px solid rgba(249,115,22,0.12);
+  overflow:hidden;
+}
+.trust-track{
+  display:flex;align-items:center;gap:48px;
+  animation:marquee 22s linear infinite;
+  white-space:nowrap;
+  width:max-content;
+}
+@keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.trust-item{
+  display:flex;align-items:center;gap:10px;
+  font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+  color:rgba(203,213,225,0.7);flex-shrink:0;
+}
+.trust-icon{font-size:1rem}
+
+/* ============================================================
+   PRODUCTS SECTION
+   ============================================================ */
+#products{background:var(--gradient-bg)}
+.products-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+  gap:24px;
+}
+
+/* PRODUCT CARD */
+.product-card{
+  background:var(--card-bg);
+  border:1px solid var(--card-border);
+  border-radius:var(--radius-card);
+  overflow:hidden;
+  position:relative;
+  transition:transform 0.45s var(--ease-luxury),box-shadow 0.45s var(--ease-luxury),border-color 0.45s;
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  cursor:pointer;
+}
+.product-card:hover{
+  transform:translateY(-8px) scale(1.01);
+  box-shadow:0 24px 60px rgba(0,0,0,0.5);
+  border-color:rgba(249,115,22,0.3);
+}
+.product-card.trending{
+  border-color:rgba(249,115,22,0.2);
+  animation:glow-border 3s ease-in-out infinite;
+}
+@keyframes glow-border{
+  0%,100%{box-shadow:0 0 0 rgba(249,115,22,0);border-color:rgba(249,115,22,0.2)}
+  50%{box-shadow:0 0 22px rgba(249,115,22,0.2);border-color:rgba(249,115,22,0.5)}
+}
+
+.product-img-wrap{
+  position:relative;overflow:hidden;
+  height:240px;background:linear-gradient(135deg,#111827,#1a2234);
+}
+.product-img-wrap img{
+  width:100%;height:100%;object-fit:cover;
+  transition:transform 0.55s var(--ease-luxury);
+}
+.product-card:hover .product-img-wrap img{transform:scale(1.06)}
+
+.badge-ribbon{
+  position:absolute;top:14px;left:-1px;
+  background:var(--gradient-accent);
+  color:var(--white);
+  font-size:.6rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+  padding:4px 12px 4px 14px;
+  clip-path:polygon(0 0,100% 0,calc(100% - 8px) 50%,100% 100%,0 100%);
+}
+.badge-trending{
+  position:absolute;top:14px;right:12px;
+  background:rgba(249,115,22,0.15);
+  border:1px solid rgba(249,115,22,0.4);
+  border-radius:50px;
+  color:var(--orange);
+  font-size:.65rem;font-weight:700;letter-spacing:.06em;
+  padding:4px 10px;
+}
+.badge-stock{
+  position:absolute;bottom:12px;left:12px;right:12px;
+  background:rgba(0,0,0,0.7);
+  border:1px solid rgba(249,115,22,0.25);
+  border-radius:6px;
+  padding:5px 10px;
+  font-size:.65rem;font-weight:600;color:var(--orange-light);
+  text-align:center;
+  backdrop-filter:blur(6px);
+}
+
+.product-body{padding:18px 18px 20px}
+.product-name{
+  font-family:var(--font-head);
+  font-size:1rem;font-weight:700;
+  color:var(--white);line-height:1.3;
+  margin-bottom:10px;
+}
+.product-price-row{
+  display:flex;align-items:center;gap:10px;margin-bottom:14px;
+}
+.product-price{
+  font-family:var(--font-head);
+  font-size:1.4rem;font-weight:900;
+  color:var(--white);
+}
+.product-price sub{font-size:.75em;font-weight:600;color:var(--silver);vertical-align:baseline}
+.badge-cod{
+  display:inline-flex;align-items:center;gap:5px;
+  background:rgba(34,197,94,0.1);
+  border:1px solid rgba(34,197,94,0.25);
+  border-radius:50px;
+  padding:3px 9px;
+  font-size:.6rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;
+  color:var(--green);
+}
+.btn-add-cart{
+  position:relative;overflow:hidden;
+  width:100%;
+  background:var(--gradient-accent);
+  color:var(--white);
+  font-weight:700;
+  font-size:.82rem;
+  letter-spacing:.05em;
+  padding:13px;
+  border-radius:10px;
+  border:none;
+  transition:all var(--transition);
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  box-shadow:0 4px 20px rgba(249,115,22,0.3);
+}
+.btn-add-cart:hover{
+  box-shadow:0 8px 28px rgba(249,115,22,0.5);
+  transform:translateY(-1px);
+}
+
+/* ============================================================
+   FEATURES SECTION
+   ============================================================ */
+#features{
+  background:linear-gradient(180deg,#111827,#0A0A0A);
+}
+.features-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+  gap:20px;
+}
+.feature-card{
+  background:var(--card-bg);
+  border:1px solid var(--card-border);
+  border-radius:14px;
+  padding:28px 22px;
+  backdrop-filter:blur(10px);
+  transition:all var(--transition);
+}
+.feature-card:hover{
+  transform:translateY(-4px);
+  border-color:rgba(249,115,22,0.2);
+  box-shadow:0 12px 40px rgba(0,0,0,0.4);
+}
+.feature-icon{
+  font-size:2rem;margin-bottom:14px;
+  display:inline-block;
+  filter:drop-shadow(0 0 10px rgba(249,115,22,0.4));
+}
+.feature-title{
+  font-family:var(--font-head);
+  font-size:1rem;font-weight:700;
+  color:var(--white);margin-bottom:7px;
+}
+.feature-text{font-size:.82rem;color:rgba(203,213,225,0.6);line-height:1.55}
+
+/* ============================================================
+   REVIEWS SECTION
+   ============================================================ */
+#reviews{background:var(--gradient-bg)}
+.reviews-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+  gap:22px;
+}
+.review-card{
+  background:var(--card-bg);
+  border:1px solid var(--card-border);
+  border-radius:var(--radius-card);
+  padding:24px;
+  backdrop-filter:blur(12px);
+  transition:all var(--transition);
+}
+.review-card:hover{
+  transform:translateY(-4px);
+  border-color:rgba(249,115,22,0.2);
+  box-shadow:0 16px 48px rgba(0,0,0,0.4);
+}
+.review-head{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.review-avatar{
+  width:46px;height:46px;border-radius:50%;
+  background:var(--gradient-accent);
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--font-head);font-weight:700;font-size:1.1rem;color:var(--white);
+  flex-shrink:0;
+  box-shadow:0 0 16px rgba(249,115,22,0.3);
+}
+.review-meta{}
+.review-name{font-weight:700;font-size:.9rem;color:var(--white);margin-bottom:3px}
+.review-loc{font-size:.72rem;color:rgba(203,213,225,0.5)}
+.review-stars{display:flex;gap:3px;margin-bottom:10px}
+.star-icon{color:var(--orange);font-size:.9rem}
+.review-text{
+  font-size:.85rem;
+  color:rgba(203,213,225,0.75);
+  line-height:1.65;
+  font-style:italic;
+}
+.review-product{
+  margin-top:12px;
+  display:inline-block;
+  font-size:.65rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--orange);
+  padding:3px 8px;
+  background:rgba(249,115,22,0.08);
+  border:1px solid rgba(249,115,22,0.15);
+  border-radius:4px;
+}
+
+/* ============================================================
+   CTA BAND
+   ============================================================ */
+#cta-band{
+  background:linear-gradient(135deg,rgba(249,115,22,0.08),rgba(249,115,22,0.03),rgba(34,197,94,0.05));
+  border-top:1px solid rgba(249,115,22,0.12);
+  border-bottom:1px solid rgba(249,115,22,0.12);
+  padding:64px 20px;
+  text-align:center;
+}
+.cta-title{
+  font-family:var(--font-head);
+  font-size:clamp(1.8rem,4vw,2.8rem);
+  font-weight:800;color:var(--white);
+  letter-spacing:-.025em;margin-bottom:14px;
+}
+.cta-sub{font-size:.95rem;color:rgba(203,213,225,0.65);margin-bottom:32px}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+footer{
+  background:#070707;
+  border-top:1px solid rgba(255,255,255,0.05);
+  padding:40px 20px 28px;
+  text-align:center;
+}
+.footer-logo{
+  font-family:var(--font-head);
+  font-size:1.4rem;font-weight:900;color:var(--white);
+  margin-bottom:12px;
+}
+.footer-logo span{
+  background:var(--gradient-accent);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+}
+.footer-tagline{font-size:.8rem;color:rgba(203,213,225,0.4);margin-bottom:20px;font-style:italic}
+.footer-links{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin-bottom:20px}
+.footer-links a{
+  font-size:.75rem;font-weight:500;
+  color:rgba(203,213,225,0.5);
+  transition:color var(--transition);
+}
+.footer-links a:hover{color:var(--orange)}
+.footer-copy{font-size:.7rem;color:rgba(203,213,225,0.3)}
+
+/* ============================================================
+   CART DRAWER
+   ============================================================ */
+#cart-overlay{
+  position:fixed;inset:0;z-index:2000;
+  background:rgba(0,0,0,0.7);
+  backdrop-filter:blur(4px);
+  opacity:0;pointer-events:none;
+  transition:opacity 0.35s;
+}
+#cart-overlay.open{opacity:1;pointer-events:all}
+
+#cart-drawer{
+  position:fixed;top:0;right:0;bottom:0;z-index:2001;
+  width:min(420px,100vw);
+  background:linear-gradient(180deg,#0d1520,#0A0A0A);
+  border-left:1px solid rgba(255,255,255,0.07);
+  display:flex;flex-direction:column;
+  transform:translateX(100%);
+  transition:transform 0.45s var(--ease-luxury);
+}
+#cart-drawer.open{transform:translateX(0)}
+
+.cart-header{
+  padding:22px 22px 18px;
+  border-bottom:1px solid rgba(255,255,255,0.06);
+  display:flex;align-items:center;justify-content:space-between;
+}
+.cart-title{
+  font-family:var(--font-head);
+  font-size:1.2rem;font-weight:700;color:var(--white);
+  display:flex;align-items:center;gap:8px;
+}
+.cart-close{
+  width:32px;height:32px;border-radius:50%;
+  background:rgba(255,255,255,0.06);
+  border:1px solid rgba(255,255,255,0.08);
+  color:var(--silver);
+  font-size:1.1rem;
+  display:flex;align-items:center;justify-content:center;
+  transition:all var(--transition);
+}
+.cart-close:hover{background:rgba(255,255,255,0.12);color:var(--white)}
+
+.cart-items{flex:1;overflow-y:auto;padding:16px 22px}
+.cart-empty{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  height:100%;gap:12px;
+  color:rgba(203,213,225,0.4);font-size:.88rem;
+}
+.cart-empty-icon{font-size:3rem;opacity:.4}
+
+.cart-item{
+  display:flex;gap:14px;align-items:center;
+  padding:14px 0;
+  border-bottom:1px solid rgba(255,255,255,0.05);
+}
+.cart-item-img{
+  width:60px;height:60px;border-radius:8px;overflow:hidden;
+  background:rgba(255,255,255,0.04);flex-shrink:0;
+}
+.cart-item-img img{width:100%;height:100%;object-fit:cover}
+.cart-item-info{flex:1;min-width:0}
+.cart-item-name{
+  font-size:.82rem;font-weight:600;color:var(--white);
+  line-height:1.3;margin-bottom:5px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.cart-item-price{
+  font-weight:700;font-size:.95rem;
+  background:var(--gradient-accent);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+}
+.cart-qty{
+  display:flex;align-items:center;gap:6px;
+  margin-top:7px;
+}
+.qty-btn{
+  width:24px;height:24px;border-radius:50%;
+  background:rgba(255,255,255,0.06);
+  border:1px solid rgba(255,255,255,0.1);
+  color:var(--white);font-size:.8rem;
+  display:flex;align-items:center;justify-content:center;
+  transition:all 0.25s;
+}
+.qty-btn:hover{background:rgba(249,115,22,0.2);border-color:var(--orange)}
+.qty-num{font-size:.82rem;font-weight:600;color:var(--white);min-width:18px;text-align:center}
+.cart-item-remove{
+  font-size:.75rem;color:rgba(203,213,225,0.35);
+  transition:color 0.25s;margin-left:4px;flex-shrink:0;
+}
+.cart-item-remove:hover{color:#ef4444}
+
+.cart-footer{
+  padding:18px 22px 22px;
+  border-top:1px solid rgba(255,255,255,0.06);
+}
+.cart-total-row{
+  display:flex;justify-content:space-between;align-items:center;
+  margin-bottom:8px;
+}
+.cart-total-label{font-size:.8rem;font-weight:500;color:rgba(203,213,225,0.6)}
+.cart-total-val{
+  font-family:var(--font-head);font-size:1.4rem;font-weight:800;color:var(--white);
+}
+.cart-cod-note{
+  text-align:center;margin-bottom:14px;
+  font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--green);
+}
+.btn-checkout{
+  width:100%;
+  background:var(--gradient-accent);
+  color:var(--white);font-weight:700;font-size:.9rem;letter-spacing:.04em;
+  padding:15px;border-radius:10px;
+  box-shadow:0 6px 24px rgba(249,115,22,0.35);
+  transition:all var(--transition);
+}
+.btn-checkout:hover{box-shadow:0 10px 32px rgba(249,115,22,0.5);transform:translateY(-1px)}
+
+/* ============================================================
+   UPSELL MODAL
+   ============================================================ */
+#upsell-overlay{
+  position:fixed;inset:0;z-index:3000;
+  background:rgba(0,0,0,0.8);
+  backdrop-filter:blur(8px);
+  display:flex;align-items:center;justify-content:center;
+  padding:20px;
+  opacity:0;pointer-events:none;
+  transition:opacity 0.35s;
+}
+#upsell-overlay.open{opacity:1;pointer-events:all}
+#upsell-modal{
+  background:linear-gradient(145deg,#0d1520,#111827);
+  border:1px solid rgba(249,115,22,0.25);
+  border-radius:20px;
+  padding:36px 28px;
+  max-width:440px;width:100%;
+  text-align:center;
+  box-shadow:0 0 60px rgba(249,115,22,0.15),0 40px 80px rgba(0,0,0,0.5);
+  transform:translateY(24px) scale(0.96);
+  transition:transform 0.45s var(--ease-spring);
+}
+#upsell-overlay.open #upsell-modal{transform:translateY(0) scale(1)}
+.upsell-badge{
+  display:inline-block;margin-bottom:16px;
+  font-size:.65rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--orange);padding:5px 12px;
+  background:rgba(249,115,22,0.1);border:1px solid rgba(249,115,22,0.2);border-radius:50px;
+}
+.upsell-title{
+  font-family:var(--font-head);
+  font-size:1.5rem;font-weight:800;color:var(--white);
+  margin-bottom:10px;line-height:1.2;
+}
+.upsell-sub{font-size:.85rem;color:rgba(203,213,225,0.65);margin-bottom:22px;line-height:1.55}
+.upsell-price-row{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  margin-bottom:24px;
+}
+.upsell-old{
+  font-size:1rem;color:rgba(203,213,225,0.35);
+  text-decoration:line-through;font-weight:500;
+}
+.upsell-new{
+  font-family:var(--font-head);font-size:1.8rem;font-weight:900;
+  background:var(--gradient-accent);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+}
+.upsell-actions{display:flex;flex-direction:column;gap:10px}
+.btn-upsell-yes{
+  width:100%;
+  background:var(--gradient-accent);
+  color:var(--white);font-weight:700;font-size:.9rem;letter-spacing:.04em;
+  padding:15px;border-radius:10px;
+  box-shadow:0 6px 24px rgba(249,115,22,0.4);
+  transition:all var(--transition);
+}
+.btn-upsell-yes:hover{transform:translateY(-2px);box-shadow:0 10px 32px rgba(249,115,22,0.55)}
+.btn-upsell-no{
+  background:transparent;border:1px solid rgba(255,255,255,0.1);
+  color:rgba(203,213,225,0.5);font-size:.8rem;padding:11px;border-radius:10px;
+  transition:all var(--transition);
+}
+.btn-upsell-no:hover{background:rgba(255,255,255,0.04);color:rgba(203,213,225,0.8)}
+
+/* ============================================================
+   CHECKOUT MODAL
+   ============================================================ */
+#checkout-overlay{
+  position:fixed;inset:0;z-index:3000;
+  background:rgba(0,0,0,0.85);
+  backdrop-filter:blur(10px);
+  display:flex;align-items:center;justify-content:center;
+  padding:16px;
+  opacity:0;pointer-events:none;
+  transition:opacity 0.35s;
+}
+#checkout-overlay.open{opacity:1;pointer-events:all}
+#checkout-modal{
+  background:linear-gradient(145deg,#0d1520,#111827);
+  border:1px solid rgba(255,255,255,0.08);
+  border-radius:20px;
+  padding:32px 26px;
+  max-width:460px;width:100%;
+  max-height:90svh;overflow-y:auto;
+  transform:translateY(28px) scale(0.96);
+  transition:transform 0.45s var(--ease-spring);
+  position:relative;
+}
+#checkout-overlay.open #checkout-modal{transform:translateY(0) scale(1)}
+.checkout-title{
+  font-family:var(--font-head);
+  font-size:1.4rem;font-weight:800;color:var(--white);
+  margin-bottom:6px;
+}
+.checkout-sub{font-size:.8rem;color:rgba(203,213,225,0.55);margin-bottom:22px}
+.checkout-close{
+  position:absolute;top:16px;right:16px;
+  width:30px;height:30px;border-radius:50%;
+  background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);
+  color:var(--silver);font-size:1rem;
+  display:flex;align-items:center;justify-content:center;
+  transition:all var(--transition);
+}
+.checkout-close:hover{background:rgba(255,255,255,0.1)}
+
+.form-group{margin-bottom:16px}
+.form-label{
+  display:block;font-size:.72rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;
+  color:rgba(203,213,225,0.6);margin-bottom:7px;
+}
+.form-input,.form-textarea{
+  width:100%;
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:10px;
+  padding:13px 15px;
+  font-size:.88rem;font-family:var(--font-body);
+  color:var(--white);
+  outline:none;
+  transition:all var(--transition);
+}
+.form-input::placeholder,.form-textarea::placeholder{color:rgba(203,213,225,0.3)}
+.form-input:focus,.form-textarea:focus{
+  border-color:var(--orange);
+  box-shadow:0 0 0 3px rgba(249,115,22,0.15),var(--shadow-glow);
+  background:rgba(255,255,255,0.06);
+}
+.form-textarea{resize:vertical;min-height:80px}
+.checkout-order-summary{
+  background:rgba(255,255,255,0.03);
+  border:1px solid rgba(255,255,255,0.06);
+  border-radius:10px;
+  padding:14px;
+  margin-bottom:16px;
+  font-size:.8rem;color:rgba(203,213,225,0.7);
+}
+.checkout-total{
+  font-family:var(--font-head);font-size:1.1rem;font-weight:800;color:var(--white);
+  margin-top:6px;
+}
+.btn-place-order{
+  width:100%;
+  background:var(--gradient-accent);
+  color:var(--white);font-weight:700;font-size:.95rem;letter-spacing:.04em;
+  padding:16px;border-radius:10px;
+  box-shadow:0 6px 24px rgba(249,115,22,0.4);
+  transition:all var(--transition);
+  margin-top:6px;
+}
+.btn-place-order:hover{transform:translateY(-1px);box-shadow:0 10px 32px rgba(249,115,22,0.55)}
+.btn-place-order:disabled{opacity:.6;cursor:not-allowed;transform:none}
+
+/* SUCCESS STATE */
+.checkout-success{
+  text-align:center;padding:10px 0;
+  display:none;flex-direction:column;align-items:center;gap:14px;
+}
+.checkout-success.show{display:flex}
+.success-icon{font-size:3.5rem;animation:pop-in .6s var(--ease-spring) both}
+@keyframes pop-in{from{transform:scale(0)}to{transform:scale(1)}}
+.success-title{font-family:var(--font-head);font-size:1.4rem;font-weight:800;color:var(--green)}
+.success-msg{font-size:.85rem;color:rgba(203,213,225,0.7);line-height:1.6}
+.btn-wa-confirm{
+  display:inline-flex;align-items:center;gap:10px;
+  background:#25D366;color:var(--white);
+  font-weight:700;font-size:.88rem;
+  padding:14px 28px;border-radius:50px;
+  box-shadow:0 6px 24px rgba(37,211,102,0.35);
+  transition:all var(--transition);
+  margin-top:6px;
+}
+.btn-wa-confirm:hover{transform:translateY(-2px);box-shadow:0 10px 32px rgba(37,211,102,0.5)}
+
+/* ============================================================
+   WHATSAPP FLOATING BUTTON
+   ============================================================ */
+#wa-btn{
+  position:fixed;bottom:24px;left:20px;z-index:1500;
+  width:52px;height:52px;border-radius:50%;
+  background:#25D366;
+  display:flex;align-items:center;justify-content:center;
+  color:var(--white);font-size:1.4rem;
+  box-shadow:0 6px 24px rgba(37,211,102,0.4);
+  animation:wa-pulse 2.5s ease-in-out infinite;
+  transition:all var(--transition);
+}
+#wa-btn:hover{transform:scale(1.1);box-shadow:0 10px 32px rgba(37,211,102,0.6)}
+@keyframes wa-pulse{
+  0%,100%{box-shadow:0 6px 24px rgba(37,211,102,0.4),0 0 0 0 rgba(37,211,102,0.4)}
+  60%{box-shadow:0 6px 24px rgba(37,211,102,0.4),0 0 0 12px rgba(37,211,102,0)}
+}
+
+/* ============================================================
+   CONFETTI CANVAS
+   ============================================================ */
+#confetti-canvas{
+  position:fixed;inset:0;z-index:9999;
+  pointer-events:none;
+  display:none;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media(max-width:640px){
+  .section{padding:56px 16px}
+  .products-grid{grid-template-columns:1fr 1fr;gap:14px}
+  .product-img-wrap{height:180px}
+  .product-body{padding:12px 12px 14px}
+  .product-name{font-size:.88rem}
+  .product-price{font-size:1.2rem}
+  .features-grid{grid-template-columns:1fr 1fr}
+  .reviews-grid{grid-template-columns:1fr}
+  #cart-drawer{width:100vw}
+}
+@media(max-width:400px){
+  .products-grid{grid-template-columns:1fr}
+  .hero-cta-row{flex-direction:column;width:100%}
+  .btn-primary,.btn-ghost{width:100%;justify-content:center}
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     CONFETTI CANVAS
+     ============================================================ -->
+<canvas id="confetti-canvas"></canvas>
+
+<!-- ============================================================
+     ANNOUNCEMENT BAR
+     ============================================================ -->
+<div id="announcement-bar">
+  <div class="ann-inner">
+    <div class="ann-dot"></div>
+    <span>🚚 FREE COD</span>
+    <span>·</span>
+    <span>LIMITED EDITION STOCK</span>
+    <span>·</span>
+    <span>📱 WHATSAPP CONFIRMATION</span>
+    <div class="ann-dot"></div>
+  </div>
+</div>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<nav id="navbar">
+  <div class="nav-logo">Fit<span>Mart</span></div>
+  <div class="nav-actions">
+    <button class="nav-cart-btn" id="open-cart-btn" aria-label="Open cart">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+      Cart
+      <span class="cart-badge" id="cart-badge">0</span>
+    </button>
+  </div>
+</nav>
+
+<!-- ============================================================
+     HERO SECTION
+     ============================================================ -->
+<section id="hero">
+  <div class="hero-video-wrap">
+    <iframe
+      src="https://player.vimeo.com/video/1177373996?background=1&autoplay=1&loop=1&muted=1&quality=1080p&dnt=1"
+      allow="autoplay; fullscreen"
+      allowfullscreen
+      title="Hero background video"
+      loading="lazy"
+      style="position:absolute;top:50%;left:50%;width:177.78%;height:100%;min-width:100%;transform:translate(-50%,-50%);pointer-events:none"
+    ></iframe>
+  </div>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <div class="hero-badge-dot"></div>
+      100% Free Cash On Delivery
+    </div>
+    <h1 class="hero-h1">Train Like a<br><span class="accent">Champion.</span></h1>
+    <p class="hero-sub">Elite Home Fitness Equipment &nbsp;|&nbsp; 100% FREE Cash On Delivery</p>
+    <div class="hero-cta-row">
+      <button class="btn-primary" onclick="scrollToProducts()" id="hero-cta">
+        Explore Collection
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+      <button class="btn-ghost" id="open-cart-btn-2">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        View Cart
+      </button>
+    </div>
+    <div class="hero-timer">
+      <span class="timer-label">Offer Ends In</span>
+      <div class="timer-block"><span class="timer-num" id="t-h">23</span><span class="timer-unit">hrs</span></div>
+      <span class="timer-sep">:</span>
+      <div class="timer-block"><span class="timer-num" id="t-m">59</span><span class="timer-unit">min</span></div>
+      <span class="timer-sep">:</span>
+      <div class="timer-block"><span class="timer-num" id="t-s">59</span><span class="timer-unit">sec</span></div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <div class="scroll-mouse"><div class="scroll-dot"></div></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ============================================================
+     TRUST MARQUEE STRIP
+     ============================================================ -->
+<div id="trust-strip">
+  <div class="trust-track">
+    <div class="trust-item"><span class="trust-icon">🛡️</span> 100% Safe COD</div>
+    <div class="trust-item"><span class="trust-icon">🚚</span> Free Delivery</div>
+    <div class="trust-item"><span class="trust-icon">⭐</span> 4.9★ Rated Products</div>
+    <div class="trust-item"><span class="trust-icon">📦</span> Fast Dispatch</div>
+    <div class="trust-item"><span class="trust-icon">💬</span> WhatsApp Support</div>
+    <div class="trust-item"><span class="trust-icon">🏋️</span> Premium Quality</div>
+    <div class="trust-item"><span class="trust-icon">✅</span> No Prepayment</div>
+    <div class="trust-item"><span class="trust-icon">🔥</span> Trending Products</div>
+    <!-- duplicate for seamless loop -->
+    <div class="trust-item"><span class="trust-icon">🛡️</span> 100% Safe COD</div>
+    <div class="trust-item"><span class="trust-icon">🚚</span> Free Delivery</div>
+    <div class="trust-item"><span class="trust-icon">⭐</span> 4.9★ Rated Products</div>
+    <div class="trust-item"><span class="trust-icon">📦</span> Fast Dispatch</div>
+    <div class="trust-item"><span class="trust-icon">💬</span> WhatsApp Support</div>
+    <div class="trust-item"><span class="trust-icon">🏋️</span> Premium Quality</div>
+    <div class="trust-item"><span class="trust-icon">✅</span> No Prepayment</div>
+    <div class="trust-item"><span class="trust-icon">🔥</span> Trending Products</div>
+  </div>
+</div>
+
+<!-- ============================================================
+     PRODUCTS SECTION
+     ============================================================ -->
+<section id="products" class="section">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <div class="section-label">Our Collection</div>
+      <h2 class="section-title">Elite Fitness Equipment</h2>
+      <p class="section-sub">Precision-engineered home fitness tools trusted by thousands of champions across India.</p>
+    </div>
+
+    <div class="products-grid" id="products-grid">
+
+      <!-- Product 1 – Double Spring Tummy Trimmer -->
+      <div class="product-card reveal reveal-delay-1"
+           data-id="p1"
+           data-name="Double Spring Tummy Trimmer"
+           data-price="499"
+           data-img="https://m.media-amazon.com/images/I/61i3as0EWVL._SL1500_.jpg">
+        <div class="product-img-wrap">
+          <img src="https://m.media-amazon.com/images/I/61i3as0EWVL._SL1500_.jpg" alt="Double Spring Tummy Trimmer" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22><rect fill=%22%23111827%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23F97316%22 font-size=%2248%22>💪</text></svg>'"/>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Double Spring Tummy Trimmer</div>
+          <div class="product-price-row">
+            <div class="product-price"><sub>Rs.</sub>499</div>
+            <div class="badge-cod">✔ FREE COD</div>
+          </div>
+          <button class="btn-add-cart" onclick="addToCart('p1','Double Spring Tummy Trimmer',499,'https://m.media-amazon.com/images/I/61i3as0EWVL._SL1500_.jpg',this)">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/></svg>
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- Product 2 – Tummy Trimmer + Belly Sweat Belt (TRENDING / BEST SELLER) -->
+      <div class="product-card trending reveal reveal-delay-2"
+           data-id="p2"
+           data-name="Double Spring Tummy Trimmer with Belly Sweat Belt"
+           data-price="599"
+           data-img="https://m.media-amazon.com/images/I/61JBn8mcdAL._SL1500_.jpg">
+        <div class="product-img-wrap">
+          <div class="badge-ribbon">🏆 Best Seller</div>
+          <div class="badge-trending">🔥 TRENDING</div>
+          <img src="https://m.media-amazon.com/images/I/61JBn8mcdAL._SL1500_.jpg" alt="Double Spring Tummy Trimmer with Belly Sweat Belt" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22><rect fill=%22%23111827%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23F97316%22 font-size=%2248%22>🔥</text></svg>'"/>
+          <div class="badge-stock">⚡ Only 7 Left – Selling Fast</div>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Double Spring Tummy Trimmer + Belly Sweat Belt</div>
+          <div class="product-price-row">
+            <div class="product-price"><sub>Rs.</sub>599</div>
+            <div class="badge-cod">✔ FREE COD</div>
+          </div>
+          <button class="btn-add-cart" onclick="addToCart('p2','Double Spring Tummy Trimmer with Belly Sweat Belt',599,'https://m.media-amazon.com/images/I/61JBn8mcdAL._SL1500_.jpg',this)">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/></svg>
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- Product 3 – 6-Way Wrist Ball -->
+      <div class="product-card reveal reveal-delay-3"
+           data-id="p3"
+           data-name="6-Way Wrist & Forearm Strengthener Ball"
+           data-price="299"
+           data-img="https://m.media-amazon.com/images/I/51dpFvvqYeL._SL1500_.jpg">
+        <div class="product-img-wrap">
+          <img src="https://m.media-amazon.com/images/I/51dpFvvqYeL._SL1500_.jpg" alt="6-Way Wrist & Forearm Strengthener Ball" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22><rect fill=%22%23111827%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23F97316%22 font-size=%2248%22>🏀</text></svg>'"/>
+        </div>
+        <div class="product-body">
+          <div class="product-name">6-Way Wrist &amp; Forearm Strengthener Ball</div>
+          <div class="product-price-row">
+            <div class="product-price"><sub>Rs.</sub>299</div>
+            <div class="badge-cod">✔ FREE COD</div>
+          </div>
+          <button class="btn-add-cart" onclick="addToCart('p3','6-Way Wrist &amp; Forearm Strengthener Ball',299,'https://m.media-amazon.com/images/I/51dpFvvqYeL._SL1500_.jpg',this)">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/></svg>
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- Product 4 – Finger & Hand Grip -->
+      <div class="product-card reveal reveal-delay-4"
+           data-id="p4"
+           data-name="Finger & Hand Grip Strengthener"
+           data-price="299"
+           data-img="https://m.media-amazon.com/images/I/71BAnGBwTwL._SL1500_.jpg">
+        <div class="product-img-wrap">
+          <img src="https://m.media-amazon.com/images/I/71BAnGBwTwL._SL1500_.jpg" alt="Finger & Hand Grip Strengthener" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22><rect fill=%22%23111827%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23F97316%22 font-size=%2248%22>✋</text></svg>'"/>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Finger &amp; Hand Grip Strengthener</div>
+          <div class="product-price-row">
+            <div class="product-price"><sub>Rs.</sub>299</div>
+            <div class="badge-cod">✔ FREE COD</div>
+          </div>
+          <button class="btn-add-cart" onclick="addToCart('p4','Finger &amp; Hand Grip Strengthener',299,'https://m.media-amazon.com/images/I/71BAnGBwTwL._SL1500_.jpg',this)">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/></svg>
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- Product 5 – Adjustable Hand Grip + Resistance Band -->
+      <div class="product-card reveal reveal-delay-1"
+           data-id="p5"
+           data-name="Adjustable Hand Grip Strengthener with Resistance Band"
+           data-price="399"
+           data-img="https://m.media-amazon.com/images/I/71FpkLXXcjL._SL1500_.jpg">
+        <div class="product-img-wrap">
+          <img src="https://m.media-amazon.com/images/I/71FpkLXXcjL._SL1500_.jpg" alt="Adjustable Hand Grip Strengthener with Resistance Band" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22><rect fill=%22%23111827%22 width=%22400%22 height=%22300%22/><text x=%2250%%22 y=%2250%%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23F97316%22 font-size=%2248%22>💪</text></svg>'"/>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Adjustable Hand Grip + Resistance Band</div>
+          <div class="product-price-row">
+            <div class="product-price"><sub>Rs.</sub>399</div>
+            <div class="badge-cod">✔ FREE COD</div>
+          </div>
+          <button class="btn-add-cart" onclick="addToCart('p5','Adjustable Hand Grip Strengthener with Resistance Band',399,'https://m.media-amazon.com/images/I/71FpkLXXcjL._SL1500_.jpg',this)">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/></svg>
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FEATURES SECTION
+     ============================================================ -->
+<section id="features" class="section">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <div class="section-label">Why Fit Mart</div>
+      <h2 class="section-title">Built for Champions</h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal reveal-delay-1">
+        <div class="feature-icon">🆓</div>
+        <div class="feature-title">100% Free COD</div>
+        <p class="feature-text">Zero advance payment. Pay only when your order arrives at your doorstep.</p>
+      </div>
+      <div class="feature-card reveal reveal-delay-2">
+        <div class="feature-icon">🏆</div>
+        <div class="feature-title">Premium Quality</div>
+        <p class="feature-text">Every product is precision-engineered for durability and maximum results.</p>
+      </div>
+      <div class="feature-card reveal reveal-delay-3">
+        <div class="feature-icon">⚡</div>
+        <div class="feature-title">Fast Dispatch</div>
+        <p class="feature-text">Orders confirmed via WhatsApp and dispatched within 24–48 hours.</p>
+      </div>
+      <div class="feature-card reveal reveal-delay-4">
+        <div class="feature-icon">💬</div>
+        <div class="feature-title">WhatsApp Support</div>
+        <p class="feature-text">Real humans on WhatsApp to assist you before, during and after delivery.</p>
+      </div>
+      <div class="feature-card reveal reveal-delay-1">
+        <div class="feature-icon">🏠</div>
+        <div class="feature-title">Home Training</div>
+        <p class="feature-text">Compact, portable equipment designed for serious home workouts.</p>
+      </div>
+      <div class="feature-card reveal reveal-delay-2">
+        <div class="feature-icon">🔐</div>
+        <div class="feature-title">No Prepayment Risk</div>
+        <p class="feature-text">Order with confidence. No money upfront — we ship, you inspect, then pay.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     REVIEWS SECTION
+     ============================================================ -->
+<section id="reviews" class="section">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <div class="section-label">Customer Love</div>
+      <h2 class="section-title">Trusted by Fitness Enthusiasts</h2>
+      <p class="section-sub">Real reviews from real champions who train with Fit Mart every day.</p>
+    </div>
+    <div class="reviews-grid">
+
+      <div class="review-card reveal reveal-delay-1">
+        <div class="review-head">
+          <div class="review-avatar">R</div>
+          <div class="review-meta">
+            <div class="review-name">Rahul Sharma</div>
+            <div class="review-loc">Mumbai, Maharashtra</div>
+          </div>
+        </div>
+        <div class="review-stars">
+          <span class="star-icon">★</span><span class="star-icon">★</span><span class="star-icon">★</span><span class="star-icon">★</span><span class="star-icon">★</span>
+        </div>
+        <p class="review-text">"The tummy trimmer is absolutely outstanding. Just 15 minutes daily and I can feel the burn. Delivery was lightning fast and the COD made it stress-free. 100% recommend!"</p>
+        <span class="review-product">Double Spring Tummy Trimmer</span>
+      </div>
+
+      <div class="review-card reveal reveal-delay-2">
+        <div class="review-head">
+          <div class="review-avatar" style="background:linear-gradient(135deg,#22C55E,#16A34A)">P</div>
+          <div class="review-meta">
+            <div class="review-name">Priya Nair</div>
+            <div class="review-loc">Bengaluru, Karnataka</div>
+          </div>
+        </div>
+        <div class="review-stars">
+          <span class="star-icon">★</span><span class="star-icon">★</span><span class="star-icon">★</span><span class="star-icon">★</span><span class="star-icon">★</span>
+        </div>
+        <p class="review-text">"I ordered the combo with the sweat belt and honestly it's a game-changer. The quality is premium and it feels like a gym in my living room. Super happy with this purchase!"</p>
+        <span class="review-product">Tummy Trimmer + Belly Sweat Belt</span>
+      </div>
+
+      <div class="review-card reveal reveal-delay-3">
+        <div class="review-head">
+          <div class="review-avatar" style="background:linear-gradient(135deg,#3B82F6,#1D4ED8)">A</div>
+          <div class="review-meta">
+            <div class="review-name">Arjun Patel</div>
+            <div class="review-loc">Ahmedabad, Gujarat</div>
+          </div>
+        </div>
+        <div class="review-stars">
+          <span class="star-icon">★</span><span class="star-icon">★</span><span class="star-icon">★</span><span class="star-icon">★</span><span class="star-icon">★</span>
+        </div>
+        <p class="review-text">"The wrist strengthener ball is next level. My forearm strength has improved noticeably in just 2 weeks. Build quality is solid and it fits in my bag for gym and travel."</p>
+        <span class="review-product">6-Way Wrist Strengthener Ball</span>
+      </div>
+
+      <div class="review-card reveal reveal-delay-1">
+        <div class="review-head">
+          <div class="review-avatar" style="background:linear-gradient(135deg,#A855F7,#7C3AED)">S</div>
+          <div class="review-meta">
+            <div class="review-name">Sneha Reddy</div>
+            <div class="review-loc">Hyderabad, Telangana</div>
+          </div>
+        </div>
+        <div class="review-stars">
+          <span class="star-icon">★</span><span class="star-icon">★</span><span class="star-icon">★</span><span class="star-icon">★</span><span class="star-icon">★</span>
+        </div>
+        <p class="review-text">"Free COD made me try it without hesitation and I'm so glad I did! The hand grip strengthener is perfect for my daily routine. Ordered twice already. Fit Mart is the real deal!"</p>
+        <span class="review-product">Finger & Hand Grip Strengthener</span>
+      </div>
+
+      <div class="review-card reveal reveal-delay-2">
+        <div class="review-head">
+          <div class="review-avatar" style="background:linear-gradient(135deg,#F97316,#EA580C)">V</div>
+          <div class="review-meta">
+            <div class="review-name">Vikram Singh</div>
+            <div class="review-loc">Jaipur, Rajasthan</div>
+          </div>
+        </div>
+        <div class="review-stars">
+          <span class="star-icon">★</span><span class="star-icon">★</span><span class="star-icon">★</span><span class="star-icon">★</span><span class="star-icon">★</span>
+        </div>
+        <p class="review-text">"Ordered the adjustable grip strengthener and the resistance band quality is incredible. Packaging was premium, arrived in 3 days. WhatsApp order confirmation was a nice professional touch."</p>
+        <span class="review-product">Adjustable Hand Grip + Resistance Band</span>
+      </div>
+
+      <div class="review-card reveal reveal-delay-3">
+        <div class="review-head">
+          <div class="review-avatar" style="background:linear-gradient(135deg,#EC4899,#BE185D)">N</div>
+          <div class="review-meta">
+            <div class="review-name">Neha Gupta</div>
+            <div class="review-loc">Delhi, NCR</div>
+          </div>
+        </div>
+        <div class="review-stars">
+          <span class="star-icon">★</span><span class="star-icon">★</span><span class="star-icon">★</span><span class="star-icon">★</span><span class="star-icon">★</span>
+        </div>
+        <p class="review-text">"As a busy professional I needed compact home equipment. Fit Mart delivered exactly what I needed. The tummy trimmer combo is my morning ritual now. Worth every rupee — and no payment upfront!"</p>
+        <span class="review-product">Tummy Trimmer + Belly Sweat Belt</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CTA BAND
+     ============================================================ -->
+<section id="cta-band">
+  <div class="section-inner">
+    <div class="reveal">
+      <div class="section-label" style="display:block;text-align:center;margin-bottom:14px">Limited Time Offer</div>
+      <h2 class="cta-title">Start Your Fitness Journey<br>with Zero Risk</h2>
+      <p class="cta-sub">Free Cash on Delivery · Premium Equipment · WhatsApp Confirmed</p>
+      <div style="display:flex;justify-content:center">
+        <button class="btn-primary" onclick="scrollToProducts()">
+          Shop Now — 100% FREE COD
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer>
+  <div class="footer-logo">Fit<span>Mart</span></div>
+  <p class="footer-tagline">"Elite Home Fitness | 100% FREE Cash On Delivery"</p>
+  <div class="footer-links">
+    <a href="#products">Shop</a>
+    <a href="#reviews">Reviews</a>
+    <a href="https://wa.me/6205593984" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="#" onclick="openCheckout();return false">Order Now</a>
+  </div>
+  <p class="footer-copy">© 2025 Fit Mart. All rights reserved. Elite Home Fitness Equipment.</p>
+</footer>
+
+<!-- ============================================================
+     WHATSAPP FLOATING BUTTON
+     ============================================================ -->
+<a id="wa-btn" href="https://wa.me/6205593984" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- ============================================================
+     CART DRAWER
+     ============================================================ -->
+<div id="cart-overlay"></div>
+<aside id="cart-drawer" aria-label="Shopping cart">
+  <div class="cart-header">
+    <div class="cart-title">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/></svg>
+      Your Cart
+    </div>
+    <button class="cart-close" id="cart-close-btn">✕</button>
+  </div>
+  <div class="cart-items" id="cart-items-list"></div>
+  <div class="cart-footer" id="cart-footer">
+    <div class="cart-total-row">
+      <span class="cart-total-label">Grand Total</span>
+      <span class="cart-total-val" id="cart-total">Rs. 0</span>
+    </div>
+    <div class="cart-cod-note">✅ 100% FREE Cash on Delivery</div>
+    <button class="btn-checkout" id="checkout-btn">Place Order — FREE COD</button>
+  </div>
+</aside>
+
+<!-- ============================================================
+     UPSELL MODAL
+     ============================================================ -->
+<div id="upsell-overlay">
+  <div id="upsell-modal">
+    <div class="upsell-badge">💎 Upgrade Available</div>
+    <h3 class="upsell-title">Upgrade to Pro Combo 💎</h3>
+    <p class="upsell-sub">You added the Tummy Trimmer. Get it bundled with the <strong style="color:var(--white)">Belly Sweat Belt</strong> for maximum results — only Rs. 100 more!</p>
+    <div class="upsell-price-row">
+      <span class="upsell-old">Rs. 499 + extra</span>
+      <span class="upsell-new">Rs. 599</span>
+    </div>
+    <div class="upsell-actions">
+      <button class="btn-upsell-yes" onclick="upgradeToCombo()">Yes! Upgrade to Pro Combo →</button>
+      <button class="btn-upsell-no" onclick="closeUpsell()">No thanks, keep basic trimmer</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     CHECKOUT MODAL
+     ============================================================ -->
+<div id="checkout-overlay">
+  <div id="checkout-modal">
+    <button class="checkout-close" id="checkout-close-btn">✕</button>
+    <div id="checkout-form-wrap">
+      <h3 class="checkout-title">Place Your Order</h3>
+      <p class="checkout-sub">Fill in your details — we'll confirm via WhatsApp. FREE COD. No advance payment.</p>
+      <div class="checkout-order-summary" id="checkout-summary">
+        Your cart is empty.
+      </div>
+      <form id="order-form" action="https://formspree.io/f/mdalrnbk" method="POST">
+        <input type="hidden" name="cart_summary" id="cart-summary-field"/>
+        <div class="form-group">
+          <label class="form-label" for="c-name">Full Name</label>
+          <input class="form-input" type="text" id="c-name" name="name" placeholder="Enter your full name" required/>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="c-phone">Phone Number</label>
+          <input class="form-input" type="tel" id="c-phone" name="phone" placeholder="+91 XXXXX XXXXX" required/>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="c-address">Delivery Address</label>
+          <textarea class="form-textarea" id="c-address" name="address" placeholder="House no., Street, City, State, PIN code" required></textarea>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="c-notes">Special Instructions (optional)</label>
+          <input class="form-input" type="text" id="c-notes" name="instructions" placeholder="Any special delivery notes"/>
+        </div>
+        <button type="submit" class="btn-place-order" id="place-order-btn">
+          🛒 Place FREE COD Order
+        </button>
+      </form>
+    </div>
+    <div class="checkout-success" id="checkout-success">
+      <div class="success-icon">🎉</div>
+      <div class="success-title">Order Placed Successfully!</div>
+      <p class="success-msg">Your FREE COD order has been placed.<br><strong style="color:var(--white)">Fit Mart will confirm via WhatsApp shortly.</strong><br><br>Thank you for choosing Fit Mart. Get ready to train like a champion!</p>
+      <a class="btn-wa-confirm" href="https://wa.me/6205593984?text=Hi%20Fit%20Mart!%20I%20just%20placed%20my%20COD%20order.%20Please%20confirm." target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Confirm on WhatsApp
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     JAVASCRIPT
+     ============================================================ -->
+<script>
+// ============================================================
+// CART STATE (localStorage persistence)
+// ============================================================
+let cart = JSON.parse(localStorage.getItem('fm_cart')||'[]');
+
+function saveCart(){localStorage.setItem('fm_cart',JSON.stringify(cart))}
+
+function getCartCount(){return cart.reduce((s,i)=>s+i.qty,0)}
+function getCartTotal(){return cart.reduce((s,i)=>s+i.price*i.qty,0)}
+
+function updateBadge(){
+  const c=getCartCount();
+  const b=document.getElementById('cart-badge');
+  b.textContent=c;
+  b.classList.toggle('visible',c>0);
+}
+
+// ============================================================
+// RENDER CART
+// ============================================================
+function renderCart(){
+  const list=document.getElementById('cart-items-list');
+  const footer=document.getElementById('cart-footer');
+  const total=document.getElementById('cart-total');
+
+  if(!cart.length){
+    list.innerHTML=`<div class="cart-empty"><div class="cart-empty-icon">🛒</div><p>Your cart is empty.<br>Add some elite gear!</p></div>`;
+    footer.style.display='none';
+    return;
+  }
+  footer.style.display='block';
+
+  list.innerHTML=cart.map((item,idx)=>`
+    <div class="cart-item">
+      <div class="cart-item-img"><img src="${item.img}" alt="${item.name}" loading="lazy" onerror="this.style.display='none'"/></div>
+      <div class="cart-item-info">
+        <div class="cart-item-name">${item.name}</div>
+        <div class="cart-item-price">Rs. ${(item.price*item.qty).toLocaleString('en-IN')}</div>
+        <div class="cart-qty">
+          <button class="qty-btn" onclick="changeQty(${idx},-1)">−</button>
+          <span class="qty-num">${item.qty}</span>
+          <button class="qty-btn" onclick="changeQty(${idx},1)">+</button>
+          <button class="cart-item-remove" onclick="removeItem(${idx})" title="Remove">✕</button>
+        </div>
+      </div>
+    </div>
+  `).join('');
+
+  total.textContent=`Rs. ${getCartTotal().toLocaleString('en-IN')}`;
+  updateBadge();
+}
+
+function changeQty(idx,delta){
+  cart[idx].qty=Math.max(1,cart[idx].qty+delta);
+  saveCart();renderCart();
+}
+function removeItem(idx){
+  cart.splice(idx,1);
+  saveCart();renderCart();
+}
+
+// ============================================================
+// ADD TO CART
+// ============================================================
+let upsellShown=false;
+
+function addToCart(id,name,price,img,btn){
+  // Ripple
+  const r=document.createElement('span');
+  r.className='ripple';
+  const rect=btn.getBoundingClientRect();
+  const size=Math.max(rect.width,rect.height);
+  r.style.cssText=`width:${size}px;height:${size}px;left:${(rect.width-size)/2}px;top:${(rect.height-size)/2}px`;
+  btn.appendChild(r);
+  setTimeout(()=>r.remove(),600);
+
+  const existing=cart.find(i=>i.id===id);
+  if(existing){existing.qty++}
+  else{cart.push({id,name,price,img,qty:1})}
+  saveCart();renderCart();updateBadge();
+
+  // Upsell for basic tummy trimmer
+  if(id==='p1'&&!upsellShown){
+    upsellShown=true;
+    setTimeout(()=>document.getElementById('upsell-overlay').classList.add('open'),600);
+  } else {
+    openCart();
+  }
+}
+
+// ============================================================
+// UPSELL
+// ============================================================
+function upgradeToCombo(){
+  // Remove p1, add p2
+  cart=cart.filter(i=>i.id!=='p1');
+  const existing=cart.find(i=>i.id==='p2');
+  if(existing){existing.qty++}
+  else{
+    cart.push({
+      id:'p2',
+      name:'Double Spring Tummy Trimmer with Belly Sweat Belt',
+      price:599,
+      img:'https://m.media-amazon.com/images/I/61JBn8mcdAL._SL1500_.jpg',
+      qty:1
+    });
+  }
+  saveCart();renderCart();updateBadge();
+  closeUpsell();
+  openCart();
+}
+function closeUpsell(){
+  document.getElementById('upsell-overlay').classList.remove('open');
+}
+
+// ============================================================
+// CART DRAWER OPEN/CLOSE
+// ============================================================
+function openCart(){
+  renderCart();
+  document.getElementById('cart-overlay').classList.add('open');
+  document.getElementById('cart-drawer').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeCart(){
+  document.getElementById('cart-overlay').classList.remove('open');
+  document.getElementById('cart-drawer').classList.remove('open');
+  document.body.style.overflow='';
+}
+
+document.getElementById('open-cart-btn').addEventListener('click',openCart);
+document.getElementById('open-cart-btn-2').addEventListener('click',openCart);
+document.getElementById('cart-overlay').addEventListener('click',closeCart);
+document.getElementById('cart-close-btn').addEventListener('click',closeCart);
+
+// ============================================================
+// CHECKOUT MODAL
+// ============================================================
+function openCheckout(){
+  if(!cart.length){openCart();return}
+  const summary=document.getElementById('checkout-summary');
+  const field=document.getElementById('cart-summary-field');
+  const lines=cart.map(i=>`${i.name} x${i.qty} = Rs.${i.price*i.qty}`).join('\n');
+  const total=`Total: Rs.${getCartTotal().toLocaleString('en-IN')} | FREE COD`;
+  summary.innerHTML=`<strong style="color:var(--white);font-size:.82rem">Order Summary:</strong><br><br>`+
+    cart.map(i=>`<span style="color:var(--silver)">${i.name} × ${i.qty}</span> — <strong style="color:var(--white)">Rs.${(i.price*i.qty).toLocaleString('en-IN')}</strong>`).join('<br>')+
+    `<div class="checkout-total" style="margin-top:10px">Total: Rs.${getCartTotal().toLocaleString('en-IN')}</div><div style="color:var(--green);font-size:.7rem;font-weight:700;margin-top:4px">✅ FREE Cash On Delivery</div>`;
+  field.value=lines+'\n'+total;
+  closeCart();
+  document.getElementById('checkout-overlay').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeCheckout(){
+  document.getElementById('checkout-overlay').classList.remove('open');
+  document.body.style.overflow='';
+}
+document.getElementById('checkout-close-btn').addEventListener('click',closeCheckout);
+document.getElementById('checkout-overlay').addEventListener('click',function(e){
+  if(e.target===this)closeCheckout();
+});
+document.getElementById('checkout-btn').addEventListener('click',openCheckout);
+
+// FORM SUBMIT
+document.getElementById('order-form').addEventListener('submit',async function(e){
+  e.preventDefault();
+  const btn=document.getElementById('place-order-btn');
+  btn.disabled=true;btn.textContent='Placing Order…';
+
+  const fd=new FormData(this);
+  try{
+    const res=await fetch('https://formspree.io/f/mdalrnbk',{method:'POST',body:fd,headers:{Accept:'application/json'}});
+    if(res.ok){
+      document.getElementById('checkout-form-wrap').style.display='none';
+      document.getElementById('checkout-success').classList.add('show');
+      launchConfetti();
+      cart=[];saveCart();renderCart();updateBadge();
+    } else {
+      btn.disabled=false;btn.textContent='🛒 Place FREE COD Order';
+      alert('Something went wrong. Please try again or contact us on WhatsApp.');
+    }
+  } catch(err){
+    btn.disabled=false;btn.textContent='🛒 Place FREE COD Order';
+    alert('Network error. Please try again.');
+  }
+});
+
+// ============================================================
+// CONFETTI
+// ============================================================
+function launchConfetti(){
+  const canvas=document.getElementById('confetti-canvas');
+  canvas.style.display='block';
+  const ctx=canvas.getContext('2d');
+  canvas.width=window.innerWidth;
+  canvas.height=window.innerHeight;
+
+  const colors=['#F97316','#FB923C','#22C55E','#FFFFFF','#FCD34D','#60A5FA','#F472B6'];
+  const pieces=[];
+  for(let i=0;i<160;i++){
+    pieces.push({
+      x:Math.random()*canvas.width,
+      y:-10-Math.random()*200,
+      r:3+Math.random()*5,
+      d:1+Math.random()*3,
+      color:colors[Math.floor(Math.random()*colors.length)],
+      tilt:Math.random()*10-10,
+      tiltAngle:0,
+      tiltSpeed:0.05+Math.random()*0.1
+    });
+  }
+
+  let frame=0;
+  function draw(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    pieces.forEach(p=>{
+      ctx.beginPath();
+      ctx.lineWidth=p.r;
+      ctx.strokeStyle=p.color;
+      ctx.moveTo(p.x+p.tilt+p.r/3,p.y);
+      ctx.lineTo(p.x+p.tilt,p.y+p.tilt+p.r*2);
+      ctx.stroke();
+    });
+    pieces.forEach(p=>{
+      p.tiltAngle+=p.tiltSpeed;
+      p.y+=p.d+1*Math.cos(frame+p.d);
+      p.x+=Math.sin(frame)*1.5;
+      p.tilt=Math.sin(p.tiltAngle)*12;
+      if(p.y>canvas.height){p.y=-10;p.x=Math.random()*canvas.width}
+    });
+    frame++;
+    if(frame<180){requestAnimationFrame(draw)}
+    else{ctx.clearRect(0,0,canvas.width,canvas.height);canvas.style.display='none'}
+  }
+  draw();
+}
+
+// ============================================================
+// COUNTDOWN TIMER (24-hour)
+// ============================================================
+(function(){
+  let key='fm_timer_end';
+  let end=parseInt(localStorage.getItem(key)||'0');
+  if(!end||end<Date.now()){
+    end=Date.now()+24*60*60*1000;
+    localStorage.setItem(key,end);
+  }
+  function tick(){
+    const diff=Math.max(0,end-Date.now());
+    const h=Math.floor(diff/3600000);
+    const m=Math.floor((diff%3600000)/60000);
+    const s=Math.floor((diff%60000)/1000);
+    document.getElementById('t-h').textContent=String(h).padStart(2,'0');
+    document.getElementById('t-m').textContent=String(m).padStart(2,'0');
+    document.getElementById('t-s').textContent=String(s).padStart(2,'0');
+    if(diff>0)requestAnimationFrame(tick);
+  }
+  tick();
+})();
+
+// ============================================================
+// NAVBAR SCROLL
+// ============================================================
+window.addEventListener('scroll',function(){
+  document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>60);
+},{passive:true});
+
+// ============================================================
+// SCROLL REVEAL (IntersectionObserver)
+// ============================================================
+const revealEls=document.querySelectorAll('.reveal');
+const revealObs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')});
+},{threshold:0.12});
+revealEls.forEach(el=>revealObs.observe(el));
+
+// ============================================================
+// SCROLL TO PRODUCTS
+// ============================================================
+function scrollToProducts(){
+  document.getElementById('products').scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+// ============================================================
+// BUTTON RIPPLE (global)
+// ============================================================
+document.querySelectorAll('.btn-primary').forEach(btn=>{
+  btn.addEventListener('click',function(e){
+    const r=document.createElement('span');
+    r.className='ripple';
+    const rect=this.getBoundingClientRect();
+    const size=Math.max(rect.width,rect.height);
+    r.style.cssText=`width:${size}px;height:${size}px;left:${e.clientX-rect.left-size/2}px;top:${e.clientY-rect.top-size/2}px`;
+    this.appendChild(r);
+    setTimeout(()=>r.remove(),600);
+  });
+});
+
+// ============================================================
+// INIT RENDER
+// ============================================================
+renderCart();
+updateBadge();
+</script>
+</body>
+</html>
